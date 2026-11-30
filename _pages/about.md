@@ -31,6 +31,11 @@ I am on the job market for the 2025/26 academic year, with an expected graduatio
 ## Upcoming Presentations
 
 * **Guild of Experimentalists Workshop**, December 7th, @ESSEC in Room P022 (Cergy, France).
+* **[Research Seminar - Economic Subject Group](https://www.port.ac.uk/research/research-seminars/business-and-law-seminars)**, March 10th at 2 PM CET, @University of Portsmouth - online (Portsmouth, United Kingdom)
+<!--
+* **X4E Workshop**, March 11th, @Philipps-Universität Marburg in Room (Marburg, Germany)
+* **CREST Internal Seminar**, March 15th, @CREST in Room (Palaiseau, France)
+-->
 
 ## News!
 
