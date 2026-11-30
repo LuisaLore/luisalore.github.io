@@ -60,7 +60,7 @@ Luca Congiu, **Luisa Lorè**, Mariangela Zoli
 
 ## Work in Progress
 
-**Environmental Costs in Second-Hand Clothing Purchase: A Voucher Choice Experiment** **(JMP)**  
+**Environmental Costs in Second-Hand Clothing Purchase: A Voucher Choice Experiment**   
 (with Luca Congiu and Mariangela Zoli)  
 *Status: **[Draft available](https://luisalore.github.io/files/jmp.pdf)***
 <!-- [[Draft](files/reparaturbonus-draft.pdf)] [[Pre-registration](link)] -->
