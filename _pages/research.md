@@ -119,7 +119,6 @@ Berardino Cesi, Alessio D'Amato, Alberto Iozzi, **Luisa Lorè**, and Zahra Murad
 <p> The transition to a circular economy requires a reduction of raw materials and resources that become waste at the end of the production and consumption cycles. To correct consumers’ and firms’ incentives, we highlight the role and design of “incentive-based instruments” with particular attention to unit based pricing and deposit-refund schemes. Subsequently, we outline significant results from the empirical literature regarding the effectiveness of the use of incentive based instruments. We then take into consideration the contributions proposed by a more recent literature, focused on the individual and social drivers underlying waste management behaviours, to evaluate the importance of moral motivations and awareness of environmental problems, but also of social norms. </p>
 </details>
 
----
 <!-- ## Replication Report
 
 **[A comment on “Enabling or Limiting Cognitive Flexibility? Evidence of Demand for Moral Commitment” by Saccardo & Serra-Garcia (2023)]()**  
