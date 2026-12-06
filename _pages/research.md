@@ -120,15 +120,13 @@ Berardino Cesi, Alessio D'Amato, Alberto Iozzi, **Luisa Lorè**, and Zahra Murad
 </details>
 
 ---
-<!--
-
-## Replication Report
+<!-- ## Replication Report
 
 **[A comment on “Enabling or Limiting Cognitive Flexibility? Evidence of Demand for Moral Commitment” by Saccardo & Serra-Garcia (2023)]()**  
 Irene Mari Buso, **Luisa Lorè**, and Zahra Murad  
 <details>
 <summary>Abstract</summary>
 <p> </p>
-</details>
+</details> -->
 
 ---
