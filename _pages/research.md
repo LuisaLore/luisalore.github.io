@@ -29,7 +29,7 @@ Irene Maria Buso, Lorenzo Ferrari, Werner Güth, **Luisa Lorè**, Lorenzo Spadon
 **[True to type? EU-style date marking and the valuation of perishable food](https://doi.org/10.1016/j.foodpol.2022.102381)**  
 Alessio D'Amato, Timo Goeschl, **Luisa Lorè**, Mariangela Zoli  
 *Food Policy*, 114, 102381, 2023.  
-*Media coverage:* [Menabò di Etica ed Economia (in Italian)](https://eticaeconomia.it/comportamenti-individuali-consumi-e-spreco-di-cibo/)  
+**Media coverage:** [Menabò di Etica ed Economia (in Italian)](https://eticaeconomia.it/comportamenti-individuali-consumi-e-spreco-di-cibo/)  
 <details>
 <summary>Abstract</summary>
 <p> Date marking is intended to help consumers make informed food safety and quality choices when confronted with perishable food products. We provide causal in-store evidence on how EU-style date marking (best before and use by) influences consumers’ valuation of perishable food around the expiry date. In a preparatory survey (n=100), we first identify perishable food items amenable to experimental manipulation. A modified multiple price list (MPL) experiment (n=200) then tests shoppers’ valuation of perishable food with expiry dates in the future and the past. We vary date mark type (use-by versus best-before) and information status (with and without education) while preventing free disposal censoring. We find that expiry dates affect consumer valuation. Variation in date mark type has little practical relevance. Educating consumers about the meaning of date mark types reduces willingness to pay for potentially unsafe food, but does not increase it for more durable items. An attentiveness experiment (n=160) finds that inattention and consumers’ native understanding of current date marks can explain the evidence from the modified MPL experiment. Jointly, these results help explaining existing observational evidence and assessing the prospects of consumer education campaigns. </p>
@@ -119,7 +119,8 @@ Berardino Cesi, Alessio D'Amato, Alberto Iozzi, **Luisa Lorè**, and Zahra Murad
 <p> The transition to a circular economy requires a reduction of raw materials and resources that become waste at the end of the production and consumption cycles. To correct consumers’ and firms’ incentives, we highlight the role and design of “incentive-based instruments” with particular attention to unit based pricing and deposit-refund schemes. Subsequently, we outline significant results from the empirical literature regarding the effectiveness of the use of incentive based instruments. We then take into consideration the contributions proposed by a more recent literature, focused on the individual and social drivers underlying waste management behaviours, to evaluate the importance of moral motivations and awareness of environmental problems, but also of social norms. </p>
 </details>
 
---- 
+---
+<!--
 
 ## Replication Report
 
