@@ -30,11 +30,11 @@ I am on the job market for the 2025/26 academic year, with an expected graduatio
 
 ## Upcoming Presentations
 
-* **Guild of Experimentalists Workshop**, December 7th at 2.30 PM CET, @ESSEC in Room P022 (Cergy, France).
 * **[Research Seminar - Economic Subject Group](https://www.port.ac.uk/research/research-seminars/business-and-law-seminars)**, March 10th at 2 PM CET, @University of Portsmouth - online (Portsmouth, United Kingdom).
 * **CREST Internal Seminar**, March 15th at 2 PM CET, @CREST (Palaiseau, France).
 <!-- * **X4E Workshop**, March 11th, @Philipps-Universität Marburg in Room (Marburg, Germany) -->
 
 ## News!
 
+<!--* **December 2026:** Awarded a research grant by the [Women and Science Chair](link), Paris Dauphine-PSL, as PI of *[Project Title]* (with [Co-author 1] and [Co-author 2]). -->
 * **August 2026:** New working paper! **[Image Dimensions and Social Perspectives: A Vignette Experiment on Second-Hand Adoption](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7064339&__cf_chl_f_tk=zvsXtWSrkges5ABonjHEK2YOp0SLY1HX9HbITqOrw8w-1783433111-1.0.1.1-S8iWuSUKhHZ.AhwrZ2.Bd_eB6d454gc.sVbbTagg.dM#)**.
