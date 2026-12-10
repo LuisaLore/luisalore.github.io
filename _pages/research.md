@@ -113,7 +113,7 @@ Luca Congiu, **Luisa Lorè**, Mariangela Zoli
 ## Policy Report
 
 **[Monetary and Non-Monetary Instruments to Guide Individual Waste Management Choices](https://www.fondazioneamga.org/wp-content/uploads/2023/06/Progetto-IOZZI.pdf)**  
-Berardino Cesi, Alessio D'Amato, Alberto Iozzi, **Luisa Lorè**, and Zahra Murad  
+Berardino Cesi, Alessio D'Amato, Alberto Iozzi, **Luisa Lorè**, and Mariangela Zoli  
 <details>
 <summary>Abstract</summary>
 <p> The transition to a circular economy requires a reduction of raw materials and resources that become waste at the end of the production and consumption cycles. To correct consumers’ and firms’ incentives, we highlight the role and design of “incentive-based instruments” with particular attention to unit based pricing and deposit-refund schemes. Subsequently, we outline significant results from the empirical literature regarding the effectiveness of the use of incentive based instruments. We then take into consideration the contributions proposed by a more recent literature, focused on the individual and social drivers underlying waste management behaviours, to evaluate the importance of moral motivations and awareness of environmental problems, but also of social norms. </p>
