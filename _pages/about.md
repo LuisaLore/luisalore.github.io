@@ -31,8 +31,12 @@ I am on the job market for the 2025/26 academic year, with an expected graduatio
 ## Upcoming Presentations
 
 * **[Research Seminar - Economic Subject Group](https://www.port.ac.uk/research/research-seminars/business-and-law-seminars)**, March 10th at 2 PM CET, @University of Portsmouth - online (Portsmouth, United Kingdom).
-* **CREST Internal Seminar**, March 15th at 2 PM CET, @CREST (Palaiseau, France).
 <!-- * **X4E Workshop**, March 11th, @Philipps-Universität Marburg in Room (Marburg, Germany) -->
+* **CREST Internal Seminar**, March 15th at 2 PM CET, @CREST (Palaiseau, France).
+<!-- * **2027 Workshop for Paris-based environmental economists**, March 31st, @PSE (Porte d'Orléans) (Paris, France) -->
+<!-- * **STEAM 2027**, April 22nd, @ (Bergen, Norway) -->
+<!-- * **ASFEE 2027**, ?, @ (Paris, France) -->
+<!-- * **EAERE 2027**, ?, @ (Madrid, Spain) -->
 
 ## News!
 
