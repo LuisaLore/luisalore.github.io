@@ -12,22 +12,6 @@ I am a Postdoctoral Researcher at [CREST (Center for Research in Economics and S
 
 Using field experiments, I investigate how economic incentives and behavioral biases influence decisions in markets that impact sustainability and social welfare. My broader research agenda includes prosocial behavior and gender economics.
 
-<!-- My dissertation, ***Repair and Reuse Economics***, focuses on reducing fraudulent behavior among repair service providers and understanding consumer reluctance toward purchasing second-hand goods. I design and implement field interventions to address market failures and behavioral barriers in both sectors. My doctoral research was conducted as part of the [SFB F63 *Credence Goods, Incentives and Behavior*](https://www.uibk.ac.at/credence-goods/) project on Field Experiments in Credence Goods Markets.  -->
-
-<!-- ## Job Market 2025/26
-
-I am on the job market for the 2025/26 academic year, with an expected graduation date of Fall 2026. I am available for interviews.
-
-### JMP: Environmental costs in second-hand clothing purchase: A voucher choice experiment
-
-**[Download my Job Market Paper](files/jmp.pdf)**
-
-<details>
-<summary>Abstract</summary>
-<p> (abstract invariato) </p>
-</details>
--->
-
 ## Upcoming Presentations
 
 * **[Research Seminar - Economic Subject Group](https://www.port.ac.uk/research/research-seminars/business-and-law-seminars)**, March 10th at 2 PM CET, @University of Portsmouth - online (Portsmouth, United Kingdom).
