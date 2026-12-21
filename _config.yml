@@ -35,7 +35,7 @@ author:
   # Academic websites
   academia         : # URL
   arxiv            : # URL - Update with the correct link to your profile
-  googlescholar    : # "https://scholar.google.com/citations?user=QQezJHoAAAAJ&"
+  googlescholar    : "https://scholar.google.com/citations?user=QQezJHoAAAAJ&"
   osf              : # "https://osf.io/xqw7r/"  # Add your full OSF URL here
   inspire-hep      : # URL
   impactstory      : # URL
